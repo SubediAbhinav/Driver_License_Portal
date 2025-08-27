@@ -1,0 +1,143 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+}
+
+/* Header Styling */
+.header {
+    background-color: #002F6C; /* Nepal govt dark blue */
+    color: white;
+    padding: 30px;
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center; /* Align items vertically */
+    justify-content: center; /* Center the text */
+    position: relative; /* Needed for absolute positioning */
+}
+
+/* Logo Styling */
+.header .left-logo {
+    height: 80px; /* Adjust image size */
+    position: absolute;
+    left: 15px; /* Move image to the left */
+    top: 50%;
+    transform: translateY(-50%); /* Vertically center */
+}
+
+/* Right Flag Styling */
+.header .right-flag {
+    height: 80px; /* Adjust size */
+    position: absolute;
+    right: 15px; /* Move to the right */
+    top: 50%;
+    transform: translateY(-50%); /* Center vertically */
+}
+
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: left;
+    background-color: #00509E; /* Slightly lighter blue */
+    padding: 10px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background-color: #003366;
+    border-radius: 5px;
+}
+
+/* Container */
+.container {
+    max-width: 600px;
+    background: white;
+    margin: 30px auto;
+    padding: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Headings */
+h2 {
+    margin-bottom: 15px;
+    color: #002F6C;
+}
+
+h3 {
+    color: #00509E;
+    margin-bottom: 10px;
+}
+
+/* Forms */
+form {
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buttons */
+.button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #00509E;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background-color: #003366;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #00509E;
+    color: white;
+}
